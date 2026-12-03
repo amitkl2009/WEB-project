@@ -14,18 +14,18 @@ function createCard(singer, container) {
 
   // ב. כותרת H2 עם שם הזמר
   const title = document.createElement("h2");
-  title.textContent = singer.name.trim();
+  title.textContent = singer.name;
 
   // ד. תמונה: המקור מהמערך, alt הוא שם הזמר, גודל 200x200
   const img = document.createElement("img");
   img.src = singer.pic;
-  img.alt = singer.name.trim();
+  img.alt = singer.name;
   img.width = 200;
   img.height = 200;
 
   // ג. פסקה עם תיאור קורות החיים
   const description = document.createElement("p");
-  description.textContent = singer.descripsion.trim();
+  description.textContent = singer.descripsion;
 
   article.appendChild(title);
   article.appendChild(img);
