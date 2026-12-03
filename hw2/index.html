@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- א. שם הקבוצה בלשונית -->
+  <title>צ'ייסר</title>
+  <!-- ב. קישור לקובץ ה-CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- ג. קישור לקובץ הנתונים, ד. קישור לקובץ ה-JS שלנו -->
+  <script src="js/singers-details.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <!-- ה. כותרת הדף -->
+    <h1>זמרי וזמרות השנה</h1>
+
+    <!-- ו. שישה כפתורי סינון, לכל אחד ID שונה -->
+    <nav class="filters">
+      <button id="btnAll">כל הזמרים</button>
+      <button id="btnFemale">זמרות</button>
+      <button id="btnMale">זמרים</button>
+      <button id="btnUnder30">מתחת לגיל 30</button>
+      <button id="btnFemaleUnder30">זמרות מתחת לגיל 30</button>
+      <button id="btnMaleUnder30">זמרים מתחת לגיל 30</button>
+    </nav>
+
+    <p id="status"></p>
+  </header>
+
+  <main>
+    <!-- ז. כאן ה-JS יכניס את כל הכרטיסיות -->
+    <section id="cards"></section>
+  </main>
+</body>
+</html>

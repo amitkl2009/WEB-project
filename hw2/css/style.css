@@ -1,0 +1,120 @@
+/* ===== הגדרות כלליות ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f1fa;
+  color: #2b2b2b;
+}
+
+/* ===== כותרת וכפתורים ===== */
+header {
+  background: linear-gradient(135deg, #5b2a86, #9b4dca);
+  color: white;
+  text-align: center;
+  padding: 30px 20px 20px;
+}
+
+h1 {
+  margin: 0 0 20px;
+  font-size: 2.4rem;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.filters button {
+  padding: 10px 18px;
+  border: 2px solid white;
+  border-radius: 25px;
+  background-color: transparent;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.filters button:hover,
+.filters button.active {
+  background-color: white;
+  color: #5b2a86;
+}
+
+#status {
+  margin: 15px 0 0;
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+/* ===== אזור הכרטיסיות ===== */
+#cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+/* ===== כרטיס זמר ===== */
+article {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+article h2 {
+  margin: 0 0 15px;
+  color: #5b2a86;
+}
+
+article img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;          /* התמונה לא נמתחת, אלא נחתכת כדי למלא 200x200 */
+  object-position: top;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px #e4d4f4; /* מסגרת שלא מקטינה את התמונה מ-200x200 */
+  background-color: #e4d4f4;     /* רקע עד שהתמונה נטענת */
+  margin-bottom: 15px;
+}
+
+article p {
+  margin: 0;
+  line-height: 1.6;
+  text-align: justify;
+  white-space: pre-line;      /* שומר על ירידות השורה מקובץ הנתונים */
+  max-height: 200px;
+  overflow-y: auto;           /* תיאור ארוך נגלל בתוך הכרטיס */
+  padding-left: 5px;
+}
+
+.empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+/* ===== רספונסיביות ===== */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  .filters button {
+    font-size: 0.9rem;
+    padding: 8px 14px;
+  }
+}
